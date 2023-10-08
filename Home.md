@@ -5,7 +5,7 @@
 ![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/block/deepslate_creeper_ore.png)
 [Farming](https://github.com/MegalBits/UselessAdditions/wiki/Farming#blocks)
 ## Items
-![](https://github.com/MegalBits/UselessAdditions/blob/master/wiki/fragmented_mob_shards.gif?raw=true) [Mob Shards](https://github.com/MegalBits/UselessAdditions/wiki/Mob-Shards)
+![](https://github.com/MegalBits/UselessAdditions/blob/master/wiki/mob_shards.gif?raw=true) [Mob Shards](https://github.com/MegalBits/UselessAdditions/wiki/Mob-Shards)
 ## Entities
 _coming soon!_
 
