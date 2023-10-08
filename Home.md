@@ -1,6 +1,6 @@
 # **UselessAdditions**
 ### Blocks
-_coming soon!_
+[Ores](https://github.com/MegalBits/UselessAdditions/wiki/Ores)
 ### Items
 _coming soon!_
 ### Entities
