@@ -8,3 +8,9 @@
 _coming soon!_
 ## Entities
 _coming soon!_
+
+
+
+***
+
+> WARNING! Wiki may be outdated, if something is different in game this is probably why.
