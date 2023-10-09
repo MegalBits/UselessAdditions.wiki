@@ -1,3 +1,5 @@
+# Emerald Tools
+
 ![](https://github.com/MegalBits/UselessAdditions/blob/master/wiki/emerald_tools.gif) Emerald tools act as an alternative to diamond tools. While having higher efficiency and enchantability emerald tools lack durability.
 
 ## Stats
