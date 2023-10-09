@@ -1,5 +1,5 @@
 ## Auto Smelting
-Auto smelting will cause blocks to have their drops smelted before dropping if possible.
+Auto smelting will cause blocks mined to have their drops smelted before dropping if possible. Also sets hit mobs on fire.
 
 > Enchanting tables: `no`
 
