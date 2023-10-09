@@ -3,7 +3,7 @@
 ![](https://github.com/MegalBits/UselessAdditions/blob/master/wiki/mob_ores.gif?raw=true) [Mob Ores](https://github.com/MegalBits/UselessAdditions/wiki/Mob-Ores)
 
 ## Items
-![](https://github.com/MegalBits/UselessAdditions/blob/master/wiki/mob_shards.gif?raw=true) [Mob Shards](https://github.com/MegalBits/UselessAdditions/wiki/Mob-Shards)
+![](https://github.com/MegalBits/UselessAdditions/blob/master/wiki/mob_shards.gif?raw=true) [Mob Resources](https://github.com/MegalBits/UselessAdditions/wiki/Mob-Resources)
 
 ![](https://github.com/MegalBits/UselessAdditions/blob/master/wiki/magic_book.gif?raw=true) [Magic Book](https://github.com/MegalBits/UselessAdditions/wiki/Magic-Book)
 
