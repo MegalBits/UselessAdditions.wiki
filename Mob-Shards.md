@@ -12,7 +12,7 @@
 
 ## Spawn Eggs
 ![](https://github.com/MegalBits/UselessAdditions/blob/master/wiki/spawn_eggs.gif?raw=true) Spawn eggs act the same as vanilla spawn eggs however cannot:
-* Spawn baby mobs
+* Spawn baby mobs by right clicking on another mob
 * Replace the mob that a spawner spawns
 
 > Obtained through crafting 
