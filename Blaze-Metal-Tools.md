@@ -15,6 +15,8 @@
 
 > Mining Level: `4`
 
+> Enchantments: [auto smelting](https://github.com/MegalBits/UselessAdditions/wiki/Enchantments#auto-smelting)
+
 ![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/blaze_metal_shovel.png?raw=true) **Blaze-Metal Shovel**
 
 > Durability: `1920`
@@ -28,6 +30,8 @@
 > Enchantability: `15`
 
 > Mining Level: `4`
+
+> Enchantments: [auto smelting](https://github.com/MegalBits/UselessAdditions/wiki/Enchantments#auto-smelting)
 
 ![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/blaze_metal_pickaxe.png?raw=true) **Blaze-Metal Pickaxe**
 
@@ -43,6 +47,8 @@
 
 > Mining Level: `4`
 
+> Enchantments: [auto smelting](https://github.com/MegalBits/UselessAdditions/wiki/Enchantments#auto-smelting)
+
 ![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/blaze_metal_axe.png?raw=true) **Blaze-Metal Axe**
 
 > Durability: `1920`
@@ -57,6 +63,8 @@
 
 > Mining Level: `4`
 
+> Enchantments: [auto smelting](https://github.com/MegalBits/UselessAdditions/wiki/Enchantments#auto-smelting)
+
 ![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/blaze_metal_hoe.png?raw=true) **Blaze-Metal Hoe**
 
 > Durability: `1920`
@@ -70,6 +78,8 @@
 > Enchantability: `15`
 
 > Mining Level: `4`
+
+> Enchantments: [auto smelting](https://github.com/MegalBits/UselessAdditions/wiki/Enchantments#auto-smelting)
 
 ## Methods of obtaining
 
