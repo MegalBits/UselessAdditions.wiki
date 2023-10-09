@@ -10,7 +10,7 @@ _coming soon!_
 
 ## Overhauls
 ![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/block/deepslate_creeper_ore.png)
-[Farming](https://github.com/MegalBits/UselessAdditions/wiki/Farming#changes)
+[Farming](https://github.com/MegalBits/UselessAdditions/wiki/Farming)
 
 
 ***
