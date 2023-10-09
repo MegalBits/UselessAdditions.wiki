@@ -1,3 +1,5 @@
+# Magic Books
+
 ![](https://github.com/MegalBits/UselessAdditions/blob/master/wiki/magic_book.gif?raw=true) Magic books are a rare evoker drop that is used to enchant/upgrade items. Magic books have 3 durability and will take 1 damage whenever used in a recipe.
 
 ## Methods of obtaining
