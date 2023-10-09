@@ -5,6 +5,8 @@
 ## Items
 ![](https://github.com/MegalBits/UselessAdditions/blob/master/wiki/mob_shards.gif?raw=true) [Mob Shards](https://github.com/MegalBits/UselessAdditions/wiki/Mob-Shards)
 
+![](https://github.com/MegalBits/UselessAdditions/blob/master/wiki/magic_book.gif?raw=true) [Magic Book](https://github.com/MegalBits/UselessAdditions/wiki/Magic-Book)
+
 ## Entities
 _coming soon!_
 
