@@ -21,4 +21,4 @@ _coming soon!_
 
 ***
 
-> WARNING! Wiki may be outdated, if something is different in game this is probably why.
+> WARNING! Wiki is a work in progress and may be outdated, if something is different in game this is probably why.
