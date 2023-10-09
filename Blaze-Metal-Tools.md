@@ -3,73 +3,73 @@
 ## Stats
 ![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/blaze_metal_sword.png?raw=true) **Blaze-Metal Sword**
 
-> Durability: 1920
+> Durability: `1920`
 
-> Attack Damage: 7.5
+> Attack Damage: `7.5`
 
-> Attack Speed: 1.6
+> Attack Speed: `1.6`
 
-> Efficiency: 8.5
+> Efficiency: `8.5`
 
-> Enchantability: 15
+> Enchantability: `15`
 
-> Mining Level: 4
+> Mining Level: `4`
 
 ![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/blaze_metal_shovel.png?raw=true) **Blaze-Metal Shovel**
 
-> Durability: 1920
+> Durability: `1920`
 
-> Attack Damage: 6
+> Attack Damage: `6`
 
-> Attack Speed: 1
+> Attack Speed: `1`
 
-> Efficiency: 8.5
+> Efficiency: `8.5`
 
-> Enchantability: 15
+> Enchantability: `15`
 
-> Mining Level: 4
+> Mining Level: `4`
 
 ![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/blaze_metal_pickaxe.png?raw=true) **Blaze-Metal Pickaxe**
 
-> Durability: 1920
+> Durability: `1920`
 
-> Attack Damage: 5.5
+> Attack Damage: `5.5`
 
-> Attack Speed: 1.2
+> Attack Speed: `1.2`
 
-> Efficiency: 8.5
+> Efficiency: `8.5`
 
-> Enchantability: 15
+> Enchantability: `15`
 
-> Mining Level: 4
+> Mining Level: `4`
 
 ![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/blaze_metal_axe.png?raw=true) **Blaze-Metal Axe**
 
-> Durability: 1920
+> Durability: `1920`
 
-> Attack Damage: 9.5
+> Attack Damage: `9.5`
 
-> Attack Speed: 1
+> Attack Speed: `1`
 
-> Efficiency: 8.5
+> Efficiency: `8.5`
 
-> Enchantability: 15
+> Enchantability: `15`
 
-> Mining Level: 4
+> Mining Level: `4`
 
 ![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/blaze_metal_hoe.png?raw=true) **Blaze-Metal Hoe**
 
-> Durability: 1920
+> Durability: `1920`
 
-> Attack Damage: 1
+> Attack Damage: `1`
 
-> Attack Speed: 4
+> Attack Speed: `4`
 
-> Efficiency: 8.5
+> Efficiency: `8.5`
 
-> Enchantability: 15
+> Enchantability: `15`
 
-> Mining Level: 4
+> Mining Level: `4`
 
 ## Methods of obtaining
 
