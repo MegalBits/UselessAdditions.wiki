@@ -13,6 +13,8 @@
 
 > Enchantability: 21
 
+> Mining Level: 3
+
 ![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/emerald_shovel.png?raw=true) **Emerald Shovel**
 
 > Durability: 625
@@ -24,6 +26,8 @@
 > Efficiency: 8.5
 
 > Enchantability: 21 
+
+> Mining Level: 3
 
 ![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/emerald_pickaxe.png?raw=true) **Emerald Pickaxe**
 
@@ -37,6 +41,8 @@
 
 > Enchantability: 21 
 
+> Mining Level: 3
+
 ![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/emerald_axe.png?raw=true) **Emerald Axe**
 
 > Durability: 625
@@ -49,6 +55,8 @@
 
 > Enchantability: 21 
 
+> Mining Level: 3
+
 ![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/emerald_hoe.png?raw=true) **Emerald Hoe**
 
 > Durability: 625
@@ -60,6 +68,8 @@
 > Efficiency: 8.5
 
 > Enchantability: 21 
+
+> Mining Level: 3
 
 ## Methods of obtaining
 
