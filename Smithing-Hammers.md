@@ -3,11 +3,11 @@
 ## Stats
 ![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/iron_hammer.png?raw=true) **Smithing Hammer**
 
-> Durability: 64 
+> Durability: `64`
 
 ![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/magic_hammer.png?raw=true) **Enchanted Smithing Hammer**
 
-> Durability: 4096
+> Durability: `4096`
 
 > Enchantments: [Crystalized Mending](https://github.com/MegalBits/UselessAdditions/wiki/Enchantments#crystalized-mending)
 
