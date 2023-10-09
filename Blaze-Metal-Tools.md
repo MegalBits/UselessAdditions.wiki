@@ -1,57 +1,65 @@
 ![](https://github.com/MegalBits/UselessAdditions/blob/master/wiki/blazing_tools.gif) Blaze-Metal tools come pre-enchanted with [auto smelting](https://github.com/MegalBits/UselessAdditions/wiki/Enchantments#auto-smelting).
 
 ## Stats
-![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/emerald_sword.png?raw=true) **Emerald Sword**
+![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/blaze_metal_sword.png?raw=true) **Blaze-Metal Sword**
 
-> Durability: 625
+> Durability: 1920
 
-> Attack Damage: 7
+> Attack Damage: 7.5
 
 > Attack Speed: 1.6
 
 > Efficiency: 8.5
 
-> Enchantability: 21
+> Enchantability: 15
 
-![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/emerald_shovel.png?raw=true) **Emerald Shovel**
+> Mining Level: 4
 
-> Durability: 625
+![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/blaze_metal_shovel.png?raw=true) **Blaze-Metal Shovel**
 
-> Attack Damage: 5.5
+> Durability: 1920
+
+> Attack Damage: 6
 
 > Attack Speed: 1
 
 > Efficiency: 8.5
 
-> Enchantability: 21 
+> Enchantability: 15
 
-![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/emerald_pickaxe.png?raw=true) **Emerald Pickaxe**
+> Mining Level: 4
 
-> Durability: 625
+![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/blaze_metal_pickaxe.png?raw=true) **Blaze-Metal Pickaxe**
 
-> Attack Damage: 5
+> Durability: 1920
+
+> Attack Damage: 5.5
 
 > Attack Speed: 1.2
 
 > Efficiency: 8.5
 
-> Enchantability: 21 
+> Enchantability: 15
 
-![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/emerald_axe.png?raw=true) **Emerald Axe**
+> Mining Level: 4
 
-> Durability: 625
+![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/blaze_metal_axe.png?raw=true) **Blaze-Metal Axe**
 
-> Attack Damage: 9
+> Durability: 1920
+
+> Attack Damage: 9.5
 
 > Attack Speed: 1
 
 > Efficiency: 8.5
 
-> Enchantability: 21 
+> Enchantability: 15
 
-![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/emerald_hoe.png?raw=true) **Emerald Hoe**
+> Mining Level: 4
 
-> Durability: 625
+![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/blaze_metal_hoe.png?raw=true) **Blaze-Metal Hoe**
+
+> Durability: 1920
 
 > Attack Damage: 1
 
@@ -59,7 +67,9 @@
 
 > Efficiency: 8.5
 
-> Enchantability: 21 
+> Enchantability: 15
+
+> Mining Level: 4
 
 ## Methods of obtaining
 
