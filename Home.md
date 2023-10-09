@@ -29,7 +29,7 @@ _coming soon!_
 ![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/lesser_golden_apple.png?raw=true)
 [Vanilla Crafting Changes](https://github.com/MegalBits/UselessAdditions/wiki/Crafting-Changes)
 
-![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/empty_disc.png?raw=true) [More Recipes](https://github.com/MegalBits/UselessAdditions/wiki/More-Recipes)
+![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/empty_disc.png?raw=true) [Expanded Recipes](https://github.com/MegalBits/UselessAdditions/wiki/Expanded-Recipes)
 
 ![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/dirt_pile.png?raw=true) [Skyblock Support](https://github.com/MegalBits/UselessAdditions/wiki/Skyblock-Support)
 
