@@ -4,7 +4,7 @@ For more info see [Mob Shards](https://github.com/MegalBits/UselessAdditions/wik
 
 ## Generation
 > Mob Ores can be found in any overworld biome between `y=-64` and `y=64`
-> Mob Ores generate with a count of `1` and a size of `6`
+> Mob Ores generate with a _count_ of `1` and a _size_ of `6`
 > 20% of Mob Ores will be discarded when exposed to air
 
 ## Drops
