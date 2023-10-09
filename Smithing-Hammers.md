@@ -9,7 +9,7 @@
 
 > Durability: 4096
 
-> Enchantments: Crystalized Mending
+> Enchantments: [Crystalized Mending](https://github.com/MegalBits/UselessAdditions/wiki/Enchantments#crystalized-mending)
 
 ## Methods of obtaining
 
