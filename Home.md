@@ -7,7 +7,7 @@
 
 ![](https://github.com/MegalBits/UselessAdditions/blob/master/wiki/magic_book.gif?raw=true) [Magic Book](https://github.com/MegalBits/UselessAdditions/wiki/Magic-Book)
 
-![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/iron_hammer.png?raw=true) [Smithing Hammers](https://github.com/MegalBits/UselessAdditions/wiki/Smithing-Hammers)
+![](https://github.com/MegalBits/UselessAdditions/blob/master/wiki/smithing_hammers.gif) [Smithing Hammers](https://github.com/MegalBits/UselessAdditions/wiki/Smithing-Hammers)
 
 ## Entities
 _coming soon!_
