@@ -1,0 +1,15 @@
+# Skyblock Support
+
+[UselessAdditions](https://github.com/MegalBits/UselessAdditions/wiki/Home) aims to add full support for a skyblock playthrough with the mod. This includes making almost every resource obtainable renewably.
+
+> Skyblock here is referring to an island consisting of at least `1 dirt` and `1 sapling/tree`
+
+## Basic Resources
+
+### Dirt, Sand, Gravel
+
+> `1-2` ![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/dirt_pile.png?raw=true) Dirt piles can be obtained whenever bone meal is taken out of a composter. `4` Dirt piles can be crafted into a dirt block
+
+> ![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/rock.png?raw=true) Rocks have a 2.5% chance to replace the dirt drop when dirt is broken. `4` Rocks can be crafted into a cobblestone block
+
+> I haven't done sand yet :(
