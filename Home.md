@@ -26,6 +26,8 @@ _coming soon!_
 ![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/emerald_hoe.png?raw=true)
 [Farming](https://github.com/MegalBits/UselessAdditions/wiki/Farming)
 
+![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/dirt_pile.png?raw=true)
+[Skyblock Support](https://github.com/MegalBits/UselessAdditions/wiki/Skyblock-Support)
 
 ***
 
