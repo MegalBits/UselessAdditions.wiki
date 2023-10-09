@@ -15,6 +15,8 @@
 
 ![](https://github.com/MegalBits/UselessAdditions/blob/master/wiki/emerald_tools.gif) [Emerald Tools](https://github.com/MegalBits/UselessAdditions/wiki/Emerald-Tools)
 
+![](https://github.com/MegalBits/UselessAdditions/blob/master/wiki/bundles.gif) [Bundles](https://github.com/MegalBits/UselessAdditions/wiki/Bundles)
+
 ## Entities
 _coming soon!_
 
