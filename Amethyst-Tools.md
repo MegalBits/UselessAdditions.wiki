@@ -1,3 +1,4 @@
+# Amethyst Tools
 ![](https://github.com/MegalBits/UselessAdditions/blob/master/wiki/amethyst_tools.gif) Amethyst tools come pre-enchanted with [crystalized mending](https://github.com/MegalBits/UselessAdditions/wiki/Enchantments#crystalized-mending).
 
 ## Stats
