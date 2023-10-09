@@ -86,3 +86,7 @@
 ## Methods of obtaining
 
 > Can be crafted like any other vanilla tool, uses emeralds as the main ingredient
+
+***
+
+> These'll likely have a crafting nerf due to how op they are comparative to their price
