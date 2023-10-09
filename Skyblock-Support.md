@@ -15,3 +15,7 @@
 > ![](https://github.com/MegalBits/UselessAdditions/blob/master/wiki/flint_.png?raw=true) Flint has a 0.25% chance to replace the dirt drop when dirt is broken. `4` Flint can be crafted into a gravel block
 
 > ![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/rock.png?raw=true) Rocks have a 2.5% chance to replace the dirt drop when dirt is broken. `4` Rocks can be crafted into a cobblestone block
+
+### Coal, Copper, Iron, Gold
+
+> Yet to come
