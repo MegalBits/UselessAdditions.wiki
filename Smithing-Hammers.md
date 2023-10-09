@@ -5,7 +5,7 @@
 
 > Durability: 64 
 
-![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/magic_hammer.png?raw=true) **Magic Hammer**
+![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/magic_hammer.png?raw=true) **Enchanted Smithing Hammer**
 
 > Durability: 4096
 
@@ -17,7 +17,7 @@
 
 ![](https://github.com/MegalBits/UselessAdditions/blob/master/wiki/craft_smithing_hammer.png?raw=true)
 
-> Smithing (![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/magic_hammer.png?raw=true) Magic Hammer)
+> Smithing (![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/magic_hammer.png?raw=true) Enchanted Smithing Hammer)
 
 ![](https://github.com/MegalBits/UselessAdditions/blob/master/wiki/craft_magic_hammer.png?raw=true)
 
