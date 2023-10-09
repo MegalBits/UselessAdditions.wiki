@@ -1,4 +1,4 @@
-![](https://github.com/MegalBits/UselessAdditions/blob/master/wiki/smithing_hammers.gif) Smithing hammers are used for smithing recipes that dont have a template.
+![](https://github.com/MegalBits/UselessAdditions/blob/master/wiki/smithing_hammers.gif) Smithing hammers are used for smithing recipes that dont have a template. Smithing hammers will take 1 damage whenever used in a recipe.
 
 ## Stats
 ![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/iron_hammer.png?raw=true) **Smithing Hammer**
