@@ -9,6 +9,12 @@
 
 ![](https://github.com/MegalBits/UselessAdditions/blob/master/wiki/smithing_hammers.gif) [Smithing Hammers](https://github.com/MegalBits/UselessAdditions/wiki/Smithing-Hammers)
 
+![](https://github.com/MegalBits/UselessAdditions/blob/master/wiki/amethyst_tools.gif) [Amethyst Tools](https://github.com/MegalBits/UselessAdditions/wiki/Amethyst-Tools)
+
+![](https://github.com/MegalBits/UselessAdditions/blob/master/wiki/blazing_tools.gif) [Blaze-Metal Tools](https://github.com/MegalBits/UselessAdditions/wiki/Blaze-Metal-Tools)
+
+![](https://github.com/MegalBits/UselessAdditions/blob/master/wiki/emerald_tools.gif) [Emerald Tools](https://github.com/MegalBits/UselessAdditions/wiki/Emerald-Tools)
+
 ## Entities
 _coming soon!_
 
