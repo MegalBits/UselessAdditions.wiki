@@ -1,3 +1,5 @@
+# Blaze-Metal Tools
+
 ![](https://github.com/MegalBits/UselessAdditions/blob/master/wiki/blazing_tools.gif) Blaze-Metal tools come pre-enchanted with [auto smelting](https://github.com/MegalBits/UselessAdditions/wiki/Enchantments#auto-smelting).
 
 ## Stats
