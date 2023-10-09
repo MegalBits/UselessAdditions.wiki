@@ -5,48 +5,48 @@
 
 > 11
 
-![](https://github.com/MegalBits/UselessAdditions/wiki/11)
+![](https://github.com/MegalBits/UselessAdditions/wiki/11.png)
 
 > 13
 
-![](https://github.com/MegalBits/UselessAdditions/wiki/13)
+![](https://github.com/MegalBits/UselessAdditions/wiki/13.png)
 
 > Blocks
 
-![](https://github.com/MegalBits/UselessAdditions/wiki/blocks)
+![](https://github.com/MegalBits/UselessAdditions/wiki/blocks.png)
 
 > Cat
 
-![](https://github.com/MegalBits/UselessAdditions/wiki/cat)
+![](https://github.com/MegalBits/UselessAdditions/wiki/cat.png)
 
 > Chirp
 
-![](https://github.com/MegalBits/UselessAdditions/wiki/chirp)
+![](https://github.com/MegalBits/UselessAdditions/wiki/chirp.png)
 
 > Far
 
-![](https://github.com/MegalBits/UselessAdditions/wiki/far)
+![](https://github.com/MegalBits/UselessAdditions/wiki/far.png)
 
 > Mall
 
-![](https://github.com/MegalBits/UselessAdditions/wiki/mall)
+![](https://github.com/MegalBits/UselessAdditions/wiki/mall.png)
 
 > Mellohi
 
-![](https://github.com/MegalBits/UselessAdditions/wiki/mellohi)
+![](https://github.com/MegalBits/UselessAdditions/wiki/mellohi.png)
 
 > Stal
 
-![](https://github.com/MegalBits/UselessAdditions/wiki/stal)
+![](https://github.com/MegalBits/UselessAdditions/wiki/stal.png)
 
 > Strad
 
-![](https://github.com/MegalBits/UselessAdditions/wiki/strad)
+![](https://github.com/MegalBits/UselessAdditions/wiki/strad.png)
 
 > Wait
 
-![](https://github.com/MegalBits/UselessAdditions/wiki/wait)
+![](https://github.com/MegalBits/UselessAdditions/wiki/wait.png)
 
 > Ward
 
-![](https://github.com/MegalBits/UselessAdditions/wiki/ward)
+![](https://github.com/MegalBits/UselessAdditions/wiki/ward.png)
