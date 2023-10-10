@@ -12,9 +12,9 @@
 
 > ![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/sand_pile.png?raw=true) Sand piles can be obtained by crushing rocks in a smithing table using a ![](https://github.com/MegalBits/UselessAdditions/blob/master/wiki/smithing_hammers.gif) [smithing hammer](https://github.com/MegalBits/UselessAdditions/wiki/Smithing-Hammers) as the `template` and flint as the `addition`
 
-> ![](https://github.com/MegalBits/UselessAdditions/blob/master/wiki/flint_.png?raw=true) Flint has a 0.25% chance to replace the dirt drop when dirt (or similar block) is broken. `4` Flint can be crafted into a gravel block
+> ![](https://github.com/MegalBits/UselessAdditions/blob/master/wiki/flint_.png?raw=true) Flint has a 2.5% chance to replace the dirt drop when dirt (or similar block) is broken. `4` Flint can be crafted into a gravel block
 
-> ![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/rock.png?raw=true) Rocks have a 2.5% chance to replace the dirt drop when dirt (or similar block) is broken. `4` Rocks can be crafted into a cobblestone block
+> ![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/rock.png?raw=true) Rocks have a 5% chance to replace the dirt drop when dirt (or similar block) is broken. `4` Rocks can be crafted into a cobblestone block
 
 ### Coal, Copper, Iron, Gold
 
