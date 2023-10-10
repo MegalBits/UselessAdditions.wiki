@@ -8,7 +8,7 @@
 
 ### Farmland Moisture
 
-> `+` Added Sprinklers which have a moisture range of `9x9` at their lowest level and `21x21` at their highest level
+> `+` Added Sprinklers which have a moisture range of `8x8` at their lowest level and `21x21` at their highest level
 
 > `=` Farmland loses moisture at twice the rate if lava is within a `13x13` radius of the farmland. Farmland cannot regain moisture if lava is nearby
 
