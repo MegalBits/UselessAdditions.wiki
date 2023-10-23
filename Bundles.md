@@ -37,11 +37,13 @@
 
 ![](https://github.com/MegalBits/UselessAdditions/blob/master/wiki/craft_diamond_bundle.png?raw=true)
 
-> Crafting (![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/netherite_bundle.png?raw=true) Netherite Bundle)
+> Smithing (![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/netherite_bundle.png?raw=true) Netherite Bundle)
 
 ![](https://github.com/MegalBits/UselessAdditions/blob/master/wiki/craft_netherite_bundle.png?raw=true)
 
-> Crafting (![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/dragon_bundle.png?raw=true) Dragon Bundle)
+> Smithing (![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/dragon_bundle.png?raw=true) Dragon Bundle)
+
+> OUTDATED IMAGE!! now uses ![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/dragon_scale.png) [dragon scale](https://github.com/MegalBits/UselessAdditions/wiki/Dragon-Drops#-dragon-scale) 
 
 ![](https://github.com/MegalBits/UselessAdditions/blob/master/wiki/craft_dragon_bundle.png?raw=true)
 
