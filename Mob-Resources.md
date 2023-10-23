@@ -16,4 +16,4 @@ Mob resources consist of ![](https://github.com/MegalBits/UselessAdditions/blob/
 * Spawn baby mobs by right clicking on another mob
 * Replace the mob that a spawner spawns
 
-> Crafting -> ?
+> Crafting ``?``
