@@ -53,10 +53,10 @@
 
 ## Methods of obtaining
 
-> Crafting (![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/iron_bundle_upgrade.png?raw=true) Iron Bundle Upgrade)
+> Crafting (![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/iron_bundle_upgrade.png?raw=true) Iron Bundle Upgrade) ->
 
 ![](https://github.com/MegalBits/UselessAdditions/blob/master/wiki/craft_iron_bundle_upgrade.png?raw=true)
 
-> Crafting (![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/diamond_bundle_upgrade.png?raw=true) Diamond Bundle Upgrade)
+> Crafting (![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/diamond_bundle_upgrade.png?raw=true) Diamond Bundle Upgrade) ->
 
 ![](https://github.com/MegalBits/UselessAdditions/blob/master/wiki/craft_diamond_bundle_upgrade.png?raw=true)
