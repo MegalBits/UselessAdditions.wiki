@@ -1,6 +1,6 @@
 # Blaze-Metal Tools
 
-![](https://github.com/MegalBits/UselessAdditions/blob/master/wiki/blazing_tools.gif) Blaze-Metal tools come pre-enchanted with [auto smelting](https://github.com/MegalBits/UselessAdditions/wiki/Enchantments#auto-smelting).
+![](https://github.com/MegalBits/UselessAdditions/blob/master/wiki/blazing_tools.gif) Blaze-Metal tools come pre-enchanted with [auto smelting](https://github.com/MegalBits/UselessAdditions/wiki/Enchantments#auto-smelting). Due to this they cannot be ![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/augment.png) [augmented](https://github.com/MegalBits/UselessAdditions/wiki/Augments).
 
 ## Stats
 ![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/blaze_metal_sword.png?raw=true) **Blaze-Metal Sword**
