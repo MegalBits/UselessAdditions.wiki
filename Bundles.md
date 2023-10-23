@@ -25,23 +25,23 @@
 
 ## Methods of obtaining
 
-> Crafting (![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/bundle.png?raw=true) Bundle) ->
+> Crafting (![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/bundle.png?raw=true) Bundle)
 
 ![](https://github.com/MegalBits/UselessAdditions/blob/master/wiki/craft_bundle.png?raw=true)
 
-> Crafting (![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/iron_bundle.png?raw=true) Iron Bundle) ->
+> Crafting (![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/iron_bundle.png?raw=true) Iron Bundle)
 
 ![](https://github.com/MegalBits/UselessAdditions/blob/master/wiki/craft_iron_bundle.png?raw=true)
 
-> Crafting (![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/diamond_bundle.png?raw=true) Diamond Bundle) ->
+> Crafting (![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/diamond_bundle.png?raw=true) Diamond Bundle)
 
 ![](https://github.com/MegalBits/UselessAdditions/blob/master/wiki/craft_diamond_bundle.png?raw=true)
 
-> Smithing (![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/netherite_bundle.png?raw=true) Netherite Bundle) ->
+> Smithing (![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/netherite_bundle.png?raw=true) Netherite Bundle)
 
 ![](https://github.com/MegalBits/UselessAdditions/blob/master/wiki/craft_netherite_bundle.png?raw=true)
 
-> Smithing (![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/dragon_bundle.png?raw=true) Dragon Bundle) ->
+> Smithing (![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/dragon_bundle.png?raw=true) Dragon Bundle)
 
 > OUTDATED IMAGE!! now uses ![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/dragon_scale.png) [dragon scale](https://github.com/MegalBits/UselessAdditions/wiki/Dragon-Drops#-dragon-scale) 
 
@@ -53,10 +53,10 @@
 
 ## Methods of obtaining
 
-> Crafting (![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/iron_bundle_upgrade.png?raw=true) Iron Bundle Upgrade) ->
+> Crafting (![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/iron_bundle_upgrade.png?raw=true) Iron Bundle Upgrade)
 
 ![](https://github.com/MegalBits/UselessAdditions/blob/master/wiki/craft_iron_bundle_upgrade.png?raw=true)
 
-> Crafting (![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/diamond_bundle_upgrade.png?raw=true) Diamond Bundle Upgrade) ->
+> Crafting (![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/diamond_bundle_upgrade.png?raw=true) Diamond Bundle Upgrade)
 
 ![](https://github.com/MegalBits/UselessAdditions/blob/master/wiki/craft_diamond_bundle_upgrade.png?raw=true)
