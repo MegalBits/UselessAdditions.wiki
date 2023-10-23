@@ -8,7 +8,7 @@ Used to augment tools and armor with draconic or _!!put draconic armor equivalen
 > Ender dragon drop -> ``1``
 
 ## ![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/dragon_scale.png) Dragon Scale
-Used in crafting dragon scale-mail armor and dragon bundles
+Used in crafting dragon scale-mail armor and ![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/dragon_bundle.png) [dragon bundles](https://github.com/MegalBits/UselessAdditions/wiki/Bundles)
 
 ### Method of obtaining
 > Ender dragon drop -> ``4 - 12``
