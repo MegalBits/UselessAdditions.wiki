@@ -1,5 +1,5 @@
 # Amethyst Tools
-![](https://github.com/MegalBits/UselessAdditions/blob/master/wiki/amethyst_tools.gif) Amethyst tools come pre-enchanted with [crystalized mending](https://github.com/MegalBits/UselessAdditions/wiki/Enchantments#crystalized-mending).
+![](https://github.com/MegalBits/UselessAdditions/blob/master/wiki/amethyst_tools.gif) Amethyst tools come pre-enchanted with [crystalized mending](https://github.com/MegalBits/UselessAdditions/wiki/Enchantments#crystalized-mending). Due to this they cannot be ![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/augment.png) [augmented](https://github.com/MegalBits/UselessAdditions/wiki/Augments).
 
 ## Stats
 ![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/amethyst_sword.png?raw=true) **Amethyst Sword**
