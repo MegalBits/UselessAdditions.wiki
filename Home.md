@@ -9,6 +9,8 @@
 
 ![](https://github.com/MegalBits/UselessAdditions/blob/master/wiki/bundles.gif) [Bundles](https://github.com/MegalBits/UselessAdditions/wiki/Bundles)
 
+![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/lesser_golden_apple.png) [Dragon Items](https://github.com/MegalBits/UselessAdditions/wiki/Dragon-Drops)
+
 ![](https://github.com/MegalBits/UselessAdditions/blob/master/wiki/smithing_hammers.gif) [Smithing Hammers](https://github.com/MegalBits/UselessAdditions/wiki/Smithing-Hammers)
 
 ![](https://github.com/MegalBits/UselessAdditions/blob/master/wiki/amethyst_tools.gif) [Amethyst Tools](https://github.com/MegalBits/UselessAdditions/wiki/Amethyst-Tools)
