@@ -85,4 +85,4 @@
 
 ## Methods of obtaining
 
-> Crafting -> Can be crafted like any other vanilla tool but substitutes sticks for netherite sticks, uses blaze-metal as the main ingredient
+> Can be crafted like any other vanilla tool but substitutes sticks for netherite sticks, uses blaze-metal as the main ingredient
