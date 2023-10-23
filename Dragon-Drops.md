@@ -25,12 +25,12 @@ Upon dying the ender dragon will always drop ![](https://github.com/MegalBits/Us
 ## Methods of obtaining
 ![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/dragon_heart.png) **Dragon Heart**
 
-> Ender dragon drop -> ``1``
+> ``1`` Dropped from ender dragon
 
 ![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/dragon_scale.png) **Dragon Scale**
 
-> Ender dragon drop -> ``4 - 12``
+> ``4 - 12`` Dropped from ender dragon
 
 ![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/dragon_flesh.png) **Dragon Flesh**
 
-> Ender dragon drop -> ``32 - 96``
+> ``32 - 96`` Dropped from ender dragon
