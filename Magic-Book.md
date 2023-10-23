@@ -7,7 +7,7 @@
 
 > <sup>1</sup>/<sub>10000</sub> (0.01%) chance to generate in any chest
 
-> Crafting 
+> Crafting ->
 
 ![](https://github.com/MegalBits/UselessAdditions/blob/master/wiki/craft_magic_book.png?raw=true)
 
