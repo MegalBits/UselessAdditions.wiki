@@ -5,7 +5,7 @@
 ### Info
 > Augments are applied through the enhancement table. Enhancement table function very similarly to smithing tables however they add to an item rather than upgrading it into a different one.
 
-### Slots
+### Enhancement Table
 > The left input slot in an enhancement table requires a ![](https://github.com/MegalBits/UselessAdditions/blob/master/wiki/smithing_hammers.gif) [smithing hammer](https://github.com/MegalBits/UselessAdditions/wiki/Smithing-Hammers). The middle input slot in an enhancement table requires your item that you would like to augment. The right input slot in an enhancement table requires your material (this decides the augment that you get).
 
 ### Materials
