@@ -1,1 +1,2 @@
-![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/augment.png) Augments
+# Augments
+![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/augment.png) Augments can be applied to items via an enhancement table which is made using diamonds, leather and obsidian. Augments offer an alternative to enchantments, often times being better than enchantments outright.
