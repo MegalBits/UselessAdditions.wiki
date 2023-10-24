@@ -12,4 +12,20 @@
 > Augments require materials to craft as a stand in for enchanting's xp levels. Materials are mostly found as rare loot from mobs, chests or items crafted using rare drops. Most mobs have a rare drop associated with them which usually have a drop rate of <sup>1</sup>/<sub>20</sub> or lower.
 
 ### Augment Cap
-> Each item by default has a maximum of 8 augments it can support. The augment cap can be raised using augments that increase it although augments that increase the cap are not plentiful. Alternatively the augment cap can be lowered (to a minimum of 1) although most augments which do this offer great benifits or are cheap for what they provide.
+> Each item by default has a maximum of 8 augments it can support. The augment cap can be raised using augments that increase it although augments that increase the cap are not plentiful. Alternatively the augment cap can be lowered (to a minimum of 1) although most augments which do this offer great benefits or are cheap for what they provide.
+
+## Augments
+
+### Withering
+Withering inflicts wither onto hit mobs.
+
+> Max level: `3`
+
+> Status effect: `wither; level*5+5, lv.1
+
+### Subterranean
+Increases mining speed based on depth while in the overworld
+
+> Max level: `1`
+
+> ???: Increases mining speed based on how far below sea level the player is while the player is in the overworld
