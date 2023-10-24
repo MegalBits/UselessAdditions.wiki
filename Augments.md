@@ -16,125 +16,42 @@
 
 ## Augments
 
-### Withering
-Inflicts wither onto hit mobs.
+### Aquatic
+Inflicts water breathing onto hit mobs.
 
 > Max level: `3`
 
-> Status effect: ``wither; (level-1)*5+10, lv.1``
+> Status effect: ``water breathing; (level-1)*2.5+5, lv.1``
 
-### Subterranean
-Increases mining speed based on depth while in the overworld
-
-> Max level: `1`
-
-> ???: Increases mining speed based on how far below sea level the player is while the player is in the overworld
-
-### Starving
-Inflicts hunger onto hit mobs.
-
-> Max level: `5`
-
-> Status effect: ``hunger; (level-1)*2+5, if (level >= 4) lv.2; else lv.1``
-
-### Splintered
-Inflicts splinters onto hit mobs.
-
-> Max level: `2`
-
-> Status effect: ``splinters; (level-1)*10+10, lv.1``
-
-### Soil
-Takes away an augment slot but gives a bit of durability.
+### Bejeweled
+Increases augment slots and durability.
 
 > Max level: `1`
 
-> Durability: `level*25`
+> Durability: ``level*250``
 
-> Augment Slots: `-1`
+> Augment Slots: ``level*4+1``
 
-### Slowing
-Inflicts slowness onto hit mobs.
-
-> Max level: `5`
-
-> Status effect: ``slowness; (level-1)*2+5, if (level >= 5) lv.3; else if (level >= 3) lv.2; else lv.1``
-
-### Slowed Falling
-Inflicts slow falling onto hit mobs.
-
-> Max level: `5`
-
-> Status effect: ``slow falling; (level-1)*2+5, if (level >= 5) lv.3; else if (level >= 3) lv.2; else lv.1``
-
-### Repairing
-Repairs items on an interval when they aren't equipped/held by the player
-
-> Max level: `2`
-
-> ???: Repairs `1` durability every ``30/level`` seconds
-
-### Quickening
-Inflicts speed onto hit mobs.
-
-> Max level: `5`
-
-> Status effect: ``speed; (level-1)*2+5, if (level >= 5) lv.3; else if (level >= 3) lv.2; else lv.1``
-
-### Poisoning
-Inflicts poison onto hit mobs.
-
-> Max level: `3`
-
-> Status effect: ``poison; (level-1)*2.5+5, lv.1``
-
-### Netherite Plated
-Makes item fireproof, increases damage and durability.
-
-> Max level: `1`
-
-> Damage: ``level*5.25+1.5``
-
-> Durability: ``level*1015``
-
-> Fireproof: Item wont be destroyed in lava/fire
-
-### Luminescence
-Inflicts glowing onto hit mobs.
-
-> Max level: `3`
-
-> Status effect: ``glowing; (level-1)*5+5, lv.1``
-
-### Iron Plated
-Increases damage and durability.
-
-> Max level: `2`
-
-> Damage: ``level``
-
-> Durability: ``level*50``
-
-### Gilded
-Increases xp gained on kill.
-
-> Max level: `2`
-
-> Xp Bonus: ``level*2``
-
-### Encrusted
-Increases damage against illager mobs.
+### Blinding
+Inflicts blindness onto hit mobs.
 
 > Max level: `4`
 
-> Damage: ``level*2.5``
+> Status effect: ``blindness; (level-1)*5+5, lv.1``
 
-### Electrified
-Inflicts stunned onto hit mobs.
+### Burning
+Sets hit mob on fire.
 
-> Max level: `1`
+> Max level: `5`
 
-> Status effect: ``stunned; 2.5, lv.1``
+> Fire Duration: ``(level-1)+1``
+
+### Crystalline
+Increases augment slots.
+
+> Max level: `5`
+
+> Augment Slots: ``level+1``
 
 ### Draconic
 Increases augment slots, damage and durability.
@@ -147,39 +64,122 @@ Increases augment slots, damage and durability.
 
 > Augment Slots: ``level*14+1``
 
-### Crystalline
-Increases augment slots.
-
-> Max level: `5`
-
-> Augment Slots: ``level+1``
-
-### Burning
-Sets hit mob on fire.
-
-> Max level: `5`
-
-> Fire Duration: ``(level-1)+1``
-
-### Blinding
-Inflicts blindness onto hit mobs.
-
-> Max level: `4`
-
-> Status effect: ``blindness; (level-1)*5+5, lv.1``
-
-### Bejeweled
-Increases augment slots and durability.
+### Electrified
+Inflicts stunned onto hit mobs.
 
 > Max level: `1`
 
-> Durability: ``level*250``
+> Status effect: ``stunned; 2.5, lv.1``
 
-> Augment Slots: ``level*4+1``
+### Encrusted
+Increases damage against illager mobs.
 
-### Aquatic
-Inflicts water breathing onto hit mobs.
+> Max level: `4`
+
+> Damage: ``level*2.5``
+
+### Gilded
+Increases xp gained on kill.
+
+> Max level: `2`
+
+> Xp Bonus: ``level*2``
+
+### Iron Plated
+Increases damage and durability.
+
+> Max level: `2`
+
+> Damage: ``level``
+
+> Durability: ``level*50``
+
+### Luminescence
+Inflicts glowing onto hit mobs.
 
 > Max level: `3`
 
-> Status effect: ``water breathing; (level-1)*2.5+5, lv.1``
+> Status effect: ``glowing; (level-1)*5+5, lv.1``
+
+### Netherite Plated
+Makes item fireproof, increases damage and durability.
+
+> Max level: `1`
+
+> Damage: ``level*5.25+1.5``
+
+> Durability: ``level*1015``
+
+> Fireproof: Item wont be destroyed in lava/fire
+
+### Poisoning
+Inflicts poison onto hit mobs.
+
+> Max level: `3`
+
+> Status effect: ``poison; (level-1)*2.5+5, lv.1``
+
+### Quickening
+Inflicts speed onto hit mobs.
+
+> Max level: `5`
+
+> Status effect: ``speed; (level-1)*2+5, if (level >= 5) lv.3; else if (level >= 3) lv.2; else lv.1``
+
+### Repairing
+Repairs items on an interval when they aren't equipped/held by the player
+
+> Max level: `2`
+
+> ???: Repairs `1` durability every ``30/level`` seconds
+
+### Slowed Falling
+Inflicts slow falling onto hit mobs.
+
+> Max level: `5`
+
+> Status effect: ``slow falling; (level-1)*2+5, if (level >= 5) lv.3; else if (level >= 3) lv.2; else lv.1``
+
+### Slowing
+Inflicts slowness onto hit mobs.
+
+> Max level: `5`
+
+> Status effect: ``slowness; (level-1)*2+5, if (level >= 5) lv.3; else if (level >= 3) lv.2; else lv.1``
+
+### Soil
+Takes away an augment slot but gives a bit of durability.
+
+> Max level: `1`
+
+> Durability: `level*25`
+
+> Augment Slots: `-1`
+
+### Splintered
+Inflicts splinters onto hit mobs.
+
+> Max level: `2`
+
+> Status effect: ``splinters; (level-1)*10+10, lv.1``
+
+### Starving
+Inflicts hunger onto hit mobs.
+
+> Max level: `5`
+
+> Status effect: ``hunger; (level-1)*2+5, if (level >= 4) lv.2; else lv.1``
+
+### Subterranean
+Increases mining speed based on depth while in the overworld
+
+> Max level: `1`
+
+> ???: Increases mining speed based on how far below sea level the player is while the player is in the overworld
+
+### Withering
+Inflicts wither onto hit mobs.
+
+> Max level: `3`
+
+> Status effect: ``wither; (level-1)*5+10, lv.1``
