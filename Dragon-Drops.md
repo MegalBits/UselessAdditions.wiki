@@ -20,7 +20,7 @@ Upon dying the ender dragon will always drop ![](https://github.com/MegalBits/Us
 
 > Saturation: ``1.2``
 
-> Effects: ``Regeneration; 5s, lv.1``
+> Effects: ``regeneration; 5s, lv.1``
 
 ## Methods of obtaining
 ![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/dragon_heart.png) **Dragon Heart**
