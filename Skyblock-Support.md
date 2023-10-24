@@ -23,4 +23,6 @@
 
 ***
 
-> Skyblock support is not a main focus of the mod, so it doesnt get updated nearly as often as the rest of the mod. Skyblock items will be balanced with regular survival in mind so may feel underpowered as to not ruin a regular playthrough. 
+> Skyblock support is not a main focus of the mod, so it doesnt get updated nearly as often as the rest of the mod. 
+
+> Skyblock items will be balanced with regular survival in mind so may feel underpowered as to not ruin a regular playthrough. 
