@@ -35,14 +35,7 @@ Inflicts hunger onto hit mobs.
 
 > Max level: `5`
 
-> Status effect: ``hunger; (level-1)*2+5, level >= 4 ? lv.1 : lv.2``
-
-### Splintered
-Inflicts splinters onto hit mobs.
-
-> Max level: `2`
-
-> Status effect: ``splinters; (level-1)*10+10, lv.1``
+> Status effect: ``hunger; (level-1)*2+5, if (level >= 4) lv.2; else lv.1``
 
 ### Splintered
 Inflicts splinters onto hit mobs.
@@ -59,3 +52,31 @@ Takes away an augment slot but gives a bit of durability.
 > Durability: `25`
 
 > Augment Slots: `-1`
+
+### Slowing
+Inflicts slowness onto hit mobs.
+
+> Max level: `5`
+
+> Status effect: ``slowness; (level-1)*2+5, if (level >= 5) lv.3; else if (level >= 3) lv.2; else lv.1``
+
+### Slowed Falling
+Inflicts slow falling onto hit mobs.
+
+> Max level: `5`
+
+> Status effect: ``slow falling; (level-1)*2+5, if (level >= 5) lv.3; else if (level >= 3) lv.2; else lv.1``
+
+### Repairing
+Repairs items on an interval when they aren't equipped/held by the player
+
+> Max level: `2`
+
+> ???: Repairs `1` durability every ``30/level`` seconds
+
+### Quickening
+Inflicts speed onto hit mobs.
+
+> Max level: `5`
+
+> Status effect: ``speed; (level-1)*2+5, if (level >= 5) lv.3; else if (level >= 3) lv.2; else lv.1``
