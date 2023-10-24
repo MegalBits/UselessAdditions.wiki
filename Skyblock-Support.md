@@ -19,3 +19,8 @@
 ### Coal, Copper, Iron, Gold
 
 > Yet to come
+
+
+***
+
+> Skyblock support is not a main focus of the mod, so it doesnt get updated nearly as often as the rest of the mod
