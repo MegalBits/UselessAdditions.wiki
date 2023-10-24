@@ -49,7 +49,7 @@ Takes away an augment slot but gives a bit of durability.
 
 > Max level: `1`
 
-> Durability: `25`
+> Durability: `level*25`
 
 > Augment Slots: `-1`
 
@@ -80,3 +80,30 @@ Inflicts speed onto hit mobs.
 > Max level: `5`
 
 > Status effect: ``speed; (level-1)*2+5, if (level >= 5) lv.3; else if (level >= 3) lv.2; else lv.1``
+
+### Poisoning
+Inflicts poison onto hit mobs.
+
+> Max level: `3`
+
+> Status effect: ``poison; (level-1)*2.5+5, lv.1``
+
+### Iron Plated
+Increases damage and durability.
+
+> Max level: `2`
+
+> Damage: ``level``
+
+> Durability: ``level*50``
+
+### Netherite Plated
+Makes item fireproof, increases damage and durability.
+
+> Max level: `1`
+
+> Damage: ``level*5.25+1.5``
+
+> Durability: ``level*1015``
+
+> ???: Item wont be destroyed in lava/fire
