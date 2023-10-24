@@ -1,8 +1,12 @@
 # Smithing Hammers
 
-![](https://github.com/MegalBits/UselessAdditions/blob/master/wiki/smithing_hammers.gif) Smithing hammers are used for smithing recipes that dont have a template. Smithing hammers will take 1 damage whenever used in a recipe.
+![](https://github.com/MegalBits/UselessAdditions/blob/master/wiki/smithing_hammers.gif) Smithing hammers are used for ![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/augment.png) [augmenting](https://github.com/MegalBits/UselessAdditions/wiki/Augments) tools and smithing recipes that dont have a template. Smithing hammers will take 1 damage whenever used in a recipe.
 
 ## Stats
+![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/wooden_hammer.png) **Makeshift Hammer**
+
+> Durability: `16`
+
 ![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/iron_hammer.png?raw=true) **Smithing Hammer**
 
 > Durability: `64`
@@ -14,6 +18,8 @@
 > Enchantments: [Crystalized Mending](https://github.com/MegalBits/UselessAdditions/wiki/Enchantments#crystalized-mending)
 
 ## Methods of obtaining
+
+> Crafting (![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/wooden_hammer.png) Hammer) ``?``
 
 > Crafting (![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/iron_hammer.png?raw=true) Hammer)
 
