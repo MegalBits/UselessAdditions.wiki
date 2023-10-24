@@ -146,3 +146,40 @@ Increases augment slots, damage and durability.
 > Durability: ``level*1800``
 
 > Augment Slots: ``level*14+1``
+
+### Crystalline
+Increases augment slots.
+
+> Max level: `5`
+
+> Augment Slots: ``level+1``
+
+### Burning
+Sets hit mob on fire.
+
+> Max level: `5`
+
+> Fire Duration: ``(level-1)+1``
+
+### Blinding
+Inflicts blindness onto hit mobs.
+
+> Max level: `4`
+
+> Status effect: ``blindness; (level-1)*5+5, lv.1``
+
+### Bejeweled
+Increases augment slots and durability.
+
+> Max level: `1`
+
+> Durability: ``level*250``
+
+> Augment Slots: ``level*4+1``
+
+### Aquatic
+Inflicts water breathing onto hit mobs.
+
+> Max level: `3`
+
+> Status effect: ``water breathing; (level-1)*2.5+5, lv.1``
