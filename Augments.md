@@ -88,15 +88,6 @@ Inflicts poison onto hit mobs.
 
 > Status effect: ``poison; (level-1)*2.5+5, lv.1``
 
-### Iron Plated
-Increases damage and durability.
-
-> Max level: `2`
-
-> Damage: ``level``
-
-> Durability: ``level*50``
-
 ### Netherite Plated
 Makes item fireproof, increases damage and durability.
 
@@ -106,4 +97,52 @@ Makes item fireproof, increases damage and durability.
 
 > Durability: ``level*1015``
 
-> ???: Item wont be destroyed in lava/fire
+> Fireproof: Item wont be destroyed in lava/fire
+
+### Luminescence
+Inflicts glowing onto hit mobs.
+
+> Max level: `3`
+
+> Status effect: ``glowing; (level-1)*5+5, lv.1``
+
+### Iron Plated
+Increases damage and durability.
+
+> Max level: `2`
+
+> Damage: ``level``
+
+> Durability: ``level*50``
+
+### Gilded
+Increases xp gained on kill.
+
+> Max level: `2`
+
+> Xp Bonus: ``level*2``
+
+### Encrusted
+Increases damage against illager mobs.
+
+> Max level: `4`
+
+> Damage: ``level*2.5``
+
+### Electrified
+Inflicts stunned onto hit mobs.
+
+> Max level: `1`
+
+> Status effect: ``stunned; 2.5, lv.1``
+
+### Draconic
+Increases augment slots, damage and durability.
+
+> Max level: `1`
+
+> Damage: ``level*11``
+
+> Durability: ``level*1800``
+
+> Augment Slots: ``level*14+1``
