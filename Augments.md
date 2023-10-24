@@ -17,11 +17,11 @@
 ## Augments
 
 ### Withering
-Withering inflicts wither onto hit mobs.
+Inflicts wither onto hit mobs.
 
 > Max level: `3`
 
-> Status effect: ``wither; level*5+5, lv.1``
+> Status effect: ``wither; (level-1)*5+10, lv.1``
 
 ### Subterranean
 Increases mining speed based on depth while in the overworld
@@ -29,3 +29,33 @@ Increases mining speed based on depth while in the overworld
 > Max level: `1`
 
 > ???: Increases mining speed based on how far below sea level the player is while the player is in the overworld
+
+### Starving
+Inflicts hunger onto hit mobs.
+
+> Max level: `5`
+
+> Status effect: ``hunger; (level-1)*2+5, level >= 4 ? lv.1 : lv.2``
+
+### Splintered
+Inflicts splinters onto hit mobs.
+
+> Max level: `2`
+
+> Status effect: ``splinters; (level-1)*10+10, lv.1``
+
+### Splintered
+Inflicts splinters onto hit mobs.
+
+> Max level: `2`
+
+> Status effect: ``splinters; (level-1)*10+10, lv.1``
+
+### Soil
+Takes away an augment slot but gives a bit of durability.
+
+> Max level: `1`
+
+> Durability: `25`
+
+> Augment Slots: `-1`
