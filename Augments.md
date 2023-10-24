@@ -21,7 +21,7 @@ Withering inflicts wither onto hit mobs.
 
 > Max level: `3`
 
-> Status effect: `wither; level*5+5, lv.1
+> Status effect: ``wither; level*5+5, lv.1``
 
 ### Subterranean
 Increases mining speed based on depth while in the overworld
