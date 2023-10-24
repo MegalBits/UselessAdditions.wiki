@@ -4,7 +4,7 @@ Upon dying the ender dragon will always drop ![](https://github.com/MegalBits/Us
 ## Info
 ![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/dragon_heart.png) **Dragon Heart**
 
-> Used to ![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/augment.png) [augment](https://github.com/MegalBits/UselessAdditions/wiki/Augments) tools and armor with draconic or _// put draconic armor equivalent here //_
+> Used to ![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/augment.png) [augment](https://github.com/MegalBits/UselessAdditions/wiki/Augments) tools and armor with [draconic](https://github.com/MegalBits/UselessAdditions/wiki/Augments#draconic) or _// put draconic armor equivalent here //_
 
 ![](https://github.com/MegalBits/UselessAdditions/blob/master/src/main/resources/assets/uselessadditions/textures/item/dragon_scale.png) **Dragon Scale**
 
